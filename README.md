@@ -105,7 +105,7 @@ Both drawings are single A3 sheets in Turkish. They were generated from the desi
 |---|---|
 | [`docs/Technical_Report_TR.pdf`](docs/Technical_Report_TR.pdf) | 31-page technical design report, Revision 2 (Turkish) |
 | [`docs/RocketPy_Simulation.pdf`](docs/RocketPy_Simulation.pdf) | Simulation notebook as PDF (Revision 2) |
-| [`docs/Design_Presentation.pdf`](docs/Design_Presentation.pdf) | 21-slide design presentation (Revision 1) |
+| [`docs/Design_Presentation.pdf`](docs/Design_Presentation.pdf) | 25-slide design presentation (Revision 2, Turkish) |
 | [`simulation/30kft_simulation.ipynb`](simulation/30kft_simulation.ipynb) | Simulation notebook with saved outputs |
 | [`simulation/30kft_simulation_standalone_TR.py`](simulation/30kft_simulation_standalone_TR.py) | Same simulation as one script that runs on its own (Turkish comments) |
 | [`simulation/data/`](simulation/data) | Motor thrust curve (ThrustCurve.org) and Cd tables |

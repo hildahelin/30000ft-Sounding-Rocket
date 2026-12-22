@@ -22,7 +22,7 @@ All figures come from simulation.
 | Apogee, no wind (AGL) | 9,144 – 9,600 m | **9,431 m** |
 | Apogee in 9 m/s wind | 9,144 – 9,600 m | **9,266 m** |
 | Rail exit speed | ≥ 30 m/s | **45.9 m/s** |
-| Static margin, after rail exit | 1.5 – 3.0 calibers | **1.55 – 2.95** |
+| Static margin, while the motor burns | 1.5 – 3.0 calibers | **1.55 – 2.95** |
 | Maximum Mach | – | **2.16** |
 | Landing speed | – | **7.2 m/s** |
 

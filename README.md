@@ -93,7 +93,7 @@ Both drawings are single A3 sheets in Turkish. They were generated from the desi
 
 ## Checks and limits
 
-- **OpenRocket cross-check:** I built the same rocket by hand in the OpenRocket 23.09 interface ([`FALCON_30k_Helin.ork`](openrocket/FALCON_30k_Helin.ork)). It reaches 9,457 m, 0.3% from RocketPy; the main parachute opens at 21 m/s and the rocket lands at 6.8 m/s. The two Cd curves agree within 4–8% while coasting.
+- **OpenRocket cross-check:** I built the same rocket by hand in the OpenRocket 23.09 interface ([`FALCON_30k_Helin.ork`](openrocket/FALCON_30k_Helin.ork)). It reaches 9,457 m, 0.3% from RocketPy; the main parachute opens at 21 m/s and the rocket lands at 6.8 m/s. While coasting, OpenRocket’s Cd is 2–8% lower at every speed, so our drag estimate is slightly conservative ([plot](openrocket/figures/Cd_comparison_OpenRocket_EN.png)). While the motor burns, OpenRocket’s static margin peaks at 4.4 through Mach 1.4 ([plot](openrocket/figures/OpenRocket_statik_marj.png)); the 3.0 upper limit applies only to the powered phase.
 - Center of pressure by hand (Barrowman) matches RocketPy: 1,637 mm in both. A simple 1D model gives 9,454 m apogee, 0.2% from RocketPy.
 - **Monte Carlo (500 flights):** mean apogee 9,406 m with a standard deviation of 541 m; 33% of flights land in the 9,144–9,600 m band. About half of the scatter comes from motor impulse and half from Cd, so the simulation should be updated with the real motor lot and measured mass before flight.
 - **Heating and flutter:** the fin surface reaches about 169 °C near burnout, which softens the outer layers of the G10. The flutter ratio drops from 1.82 to 1.64, still above the 1.5 limit.

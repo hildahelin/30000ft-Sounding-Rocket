@@ -176,7 +176,7 @@ i = (tg > ucus.out_of_rail_time)
 tablo = pd.DataFrame([
     ["GEN-01", "Tepe noktası (m AGL)", "9144 – 9600", f"{ucus.apogee - env.elevation:.0f}"],
     ["GEN-06", "Ray çıkış hızı (m/s)", "≥ 30", f"{ucus.out_of_rail_velocity:.1f}"],
-    ["AER-15", "Statik marj, ray çıkışından sonra (kalibre)", "1,5 – 3,0", f"{sm[i].min():.2f} – {sm[i].max():.2f}"],
+    ["AER-15", "Statik marj, motorlu fazda (kalibre)", "1,5 – 3,0", f"{sm[i].min():.2f} – {sm[i].max():.2f}"],
     ["—", "Maksimum Mach", "—", f"{ucus.max_mach_number:.2f}"],
     ["—", "Maksimum dinamik basınç (kPa)", "—", f"{ucus.max_dynamic_pressure / 1000:.0f}"],
 ], columns=["İster", "Büyüklük", "Hedef", "Sonuç"])
